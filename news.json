@@ -1,15 +1,7 @@
 {
- "updated": "2026-12-02T09:25Z",
+ "updated": "2026-12-03T13:50Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
-  {
-   "title": "Banned and Restricted Announcement – November 30, 2026",
-   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026",
-   "section": "Announcements",
-   "date": "2026-11-30",
-   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
-  },
   {
    "title": "The Joy of Others",
    "url": "https://magic.wizards.com/en/news/making-magic/the-joy-of-others",
@@ -33,6 +25,14 @@
    "date": "2026-11-30",
    "summary": "Play ranked MTG Arena events to earn prizes, card styles, and build your rank toward an invitation to the Qualifier Weekend event.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg"
+  },
+  {
+   "title": "Banned and Restricted Announcement – November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026",
+   "section": "Announcements",
+   "date": "2026-11-30",
+   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
   },
   {
    "title": "MTG Arena Announcements – November 23, 2026",
