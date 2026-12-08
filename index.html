@@ -413,7 +413,8 @@ ul.tight{margin:0;padding-left:1.1em;display:flex;flex-direction:column;gap:4px}
         <p class="small muted" style="margin-top:8px">Your MTG Arena cards, kept completely apart from your paper collection. They're only used when you build an Arena deck.</p>
         <div id="arenaState"></div>
         <div class="field"><span class="label">Import your Arena cards</span>
-          <p class="small muted">Export your collection from Untapped.gg, MTGA Assistant, Arena Tutor or similar, as a CSV or a list of "count name" lines. Importing replaces your current Arena list.</p>
+          <p class="small muted">Export your collection from Untapped.gg, MTGA Assistant, Arena Tutor or similar, as a CSV or a list of "count name" lines. Importing replaces your current Arena list, unless you tick <b>Add to my Arena collection</b> below.</p>
+          <label class="row small" style="gap:8px;align-items:center;margin:4px 0"><input type="checkbox" id="arenaAddMode"> Add to my Arena collection instead of replacing it (for a few new cards, like "1 Sheoldred, the Apocalypse")</label>
           <div class="row btnrow"><label class="btn" style="position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;flex:1 1 140px;cursor:pointer">Choose a file<input type="file" id="arenaFile" style="position:absolute;inset:0;width:100%;height:100%;opacity:0;font-size:100px;cursor:pointer"></label></div>
           <textarea id="arenaPaste" placeholder="4 Lightning Strike&#10;2 Sheoldred, the Apocalypse&#10;…" style="min-height:90px;margin-top:6px"></textarea>
           <div class="row btnrow"><button class="grow" id="arenaPasteBtn">Use the pasted list</button></div></div>
@@ -1279,8 +1280,10 @@ function renderArena(){
   if ($("#arenaSetsDetails").open) renderArenaSets(false);
   if ($("#arenaClear")) $("#arenaClear").onclick = e => { const b = e.target; if (!b.dataset.c) { b.dataset.c = 1; b.textContent = "Tap again to clear"; return; } S.arena = new Map(); S.arenaAt = Date.now(); S.arenaVer = 2; saveArena(); LS.set("dw.arenaSets", null); renderArena(); };
 }
-function importArena(text){
+function importArena(text, add){
   if (!S.cards.length) return;
+  if (add == null) add = !!$("#arenaAddMode")?.checked;
+  if (add && S.arena.size) return addToArena(text);
   const res = readImport(text), m = new Map();
   for (const [i, q] of res.out) { const c = card(i); if (!onArena(c) && hasArenaData()) continue; m.set(i, Math.min(isBasic(c) ? 99 : 4, (m.get(i) || 0) + q)); }
   const skipped = [...res.out.keys()].filter(i => !m.has(i)).length, unk = res.unmatched.size;
@@ -1289,6 +1292,26 @@ function importArena(text){
   const sets = arenaSetsFromCSV(text); LS.set("dw.arenaSets", sets); S.arenaSetsView = null;
   renderArena();
   $("#arenaMsg").innerHTML = `<div class="notice ok">Saved ${m.size.toLocaleString()} different Arena cards.${unk ? ` ${unk} name${unk === 1 ? "" : "s"} didn't match a card.` : ""}${skipped ? ` ${skipped} card${skipped === 1 ? " isn't" : "s aren't"} on Arena and ${skipped === 1 ? "was" : "were"} left out.` : ""} Your paper collection wasn't touched.</div>`;
+  $("#arenaPaste").value = "";
+}
+// Add cards on top of the Arena collection you already have (counts add up, capped at 4 like Arena)
+function addToArena(text){
+  const res = readImport(text), m = new Map(S.arena);
+  let added = 0, fresh = 0, skipped = 0;
+  for (const [i, q] of res.out) {
+    const c = card(i); if (!onArena(c) && hasArenaData()) { skipped++; continue; }
+    const before = m.get(i) || 0, after = Math.min(isBasic(c) ? 99 : 4, before + q);
+    if (!before) fresh++;
+    added += after - before; m.set(i, after);
+  }
+  const unk = res.unmatched.size;
+  if (!added) { $("#arenaMsg").innerHTML = `<div class="notice warn">Nothing was added.${skipped ? ` ${skipped} card${skipped === 1 ? " isn't" : "s aren't"} on Arena.` : ""}${unk ? ` ${unk} name${unk === 1 ? "" : "s"} didn't match a card.` : ""}${res.out.size && !skipped ? " You already have 4 of those." : ""}</div>`; return; }
+  S.arena = m; S.arenaAt = Date.now(); saveArena();
+  // keep Arena set completion in step for cards it already knows about
+  const as = LS.get("dw.arenaSets");
+  if (as?.names) { const idx = new Map(as.names.map((n, k) => [n, k])); for (const [i] of res.out) { const k = idx.get(card(i)[C.name]); if (k != null) as.cnt[k] = m.get(i) || 0; } LS.set("dw.arenaSets", as); }
+  renderArena();
+  $("#arenaMsg").innerHTML = `<div class="notice ok">Added ${added} card${added === 1 ? "" : "s"} to your Arena collection${fresh ? ` (${fresh} you didn't have before)` : ""}.${unk ? ` ${unk} name${unk === 1 ? "" : "s"} didn't match a card.` : ""}${skipped ? ` ${skipped} card${skipped === 1 ? " isn't" : "s aren't"} on Arena, so ${skipped === 1 ? "it was" : "they were"} skipped.` : ""}</div>`;
   $("#arenaPaste").value = "";
 }
 $("#arenaFile").addEventListener("change", e => { const f = e.target.files[0]; e.target.value = ""; if (!f) return; const r = new FileReader(); r.onload = () => importArena(String(r.result)); r.readAsText(f); });
@@ -4131,7 +4154,7 @@ function showShareOffer(name, text){
   const done = () => { box.hidden = true; box.innerHTML = ""; };
   $("#shareCancel").onclick = done;
   $("#shareArena").onclick = () => {
-    done(); importArena(text);
+    done(); importArena(text, false);
     openFold("arenaPanel"); const d = $("#arenaDetails"); if (d) d.open = true;
     ($("#arenaMsg") || d)?.scrollIntoView({ block:"center" });
   };
