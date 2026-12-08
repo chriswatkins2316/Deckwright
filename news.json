@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-08T00:46Z",
+ "updated": "2026-12-08T22:37Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
+  {
+   "title": "Arena Powered Cube Draft, December 8–January 12",
+   "url": "https://magic.wizards.com/en/news/mtg-arena/arena-powered-cube-draft",
+   "section": "Mtg Arena",
+   "date": "2026-12-08",
+   "summary": "Introducing the next iteration of Arena Powered Cube.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/2sP2osg15U0jd7nJb8shSm/8c11f3ad631228807007580f45efde87/UST_Booster_Tutor_960x540.jpg"
+  },
   {
    "title": "The State of Design 2026, Part 1",
    "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1",
@@ -43,28 +51,12 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/3ZKFVCed6Sa7m5z1QRyebE/9213e31e5020389cdfd47d2522a3a72d/MTGA_News_Icon.jpg"
   },
   {
-   "title": "Banned and Restricted Announcement – November 30, 2026",
-   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026",
-   "section": "Announcements",
-   "date": "2026-11-30",
-   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
-  },
-  {
    "title": "MTG Arena Announcements – November 30, 2026",
    "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026",
    "section": "Mtg Arena",
    "date": "2026-11-30",
    "summary": "Catch up with the latest info and events on MTG Arena.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg"
-  },
-  {
-   "title": "MTG Arena Ranked Season Details",
-   "url": "https://magic.wizards.com/en/news/mtg-arena/ranked-season",
-   "section": "Mtg Arena",
-   "date": "2026-11-30",
-   "summary": "Play ranked MTG Arena events to earn prizes, card styles, and build your rank toward an invitation to the Qualifier Weekend event.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg"
   },
   {
    "title": "Collecting Nauctis: The Sunken Realm | A First Look",
@@ -113,6 +105,14 @@
    "date": "2026-10-20",
    "summary": "The final frontier awaits in Magic: The Gathering | Star Trek. Here's everything you need to know about collecting the set before it releases on November 13.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/4Fzit8whD4Val9xUYDeo2a/5fb416bdb12f43740d0227e53e2ac859/TRK_USS_Enterprise_D_960x540.jpg"
+  },
+  {
+   "title": "Chaos Vault: The Zeta Set Puts the Playtest in Your Hands",
+   "url": "https://magic.wizards.com/en/news/announcements/chaos-vault-the-zeta-set-puts-the-playtest-in-your-hands",
+   "section": "Announcements",
+   "date": "2026-09-01",
+   "summary": "Go back in time to the very beginning with Secret Lair x MSCHF: The Zeta Set, arriving in the Chaos Vault on September 2, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6wCtpKNqK7SEflCndl1x0h/7864befc5beb0aebc5db74c39efd0835/SLD_The_Zeta_Set_960x540.jpg"
   }
  ]
 }
