@@ -1,7 +1,23 @@
 {
- "updated": "2026-12-06T19:30Z",
+ "updated": "2026-12-08T00:46Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
+  {
+   "title": "The State of Design 2026, Part 1",
+   "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-1",
+   "section": "Making Magic",
+   "date": "2026-12-07",
+   "summary": "Where has Magic gone this past year, how did fans react, and what does it mean for the future? It's time for the latest iteration of Mark Rosewater's \"State of Design\" series.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/2DfkLhL0g2Mc8yPoYZ7QTd/77b3fea7155363f52d34bad8a8c574bf/EOE_Galactic_Wayfarer_1920x1080.webp"
+  },
+  {
+   "title": "MTG Arena Announcements – December 7, 2026",
+   "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-december-7-2026",
+   "section": "Mtg Arena",
+   "date": "2026-12-07",
+   "summary": "Catch up with the latest info and events on MTG Arena.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg"
+  },
   {
    "title": "Love Your Local Game Store Returns with a New Sol Ring Promo",
    "url": "https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo",
@@ -49,14 +65,6 @@
    "date": "2026-11-30",
    "summary": "Play ranked MTG Arena events to earn prizes, card styles, and build your rank toward an invitation to the Qualifier Weekend event.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1zpLSUs3lRATxpi7PKtzS0/0bcd47bbd810f4801106358669122a5b/1920x1080-Ranked-Play-Logo-Blue.jpg"
-  },
-  {
-   "title": "The Joy of Others",
-   "url": "https://magic.wizards.com/en/news/making-magic/the-joy-of-others",
-   "section": "Making Magic",
-   "date": "2026-11-30",
-   "summary": "Mark Rosewater looks at how Magic design accounts for multiplayer interaction and table politics, and why the joy of others makes games better.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/5qWZ3NZdHXTwU5pJSGMS6Z/aabea948ca107c6550fe4907073e5d34/BLC_Rites_of_Flourishing_Julie_Dillon_1920x1080.webp"
   },
   {
    "title": "Collecting Nauctis: The Sunken Realm | A First Look",
