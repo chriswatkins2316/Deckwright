@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T22:37Z",
+ "updated": "2026-12-10T01:44Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
   {
@@ -9,6 +9,14 @@
    "date": "2026-12-08",
    "summary": "Introducing the next iteration of Arena Powered Cube.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/2sP2osg15U0jd7nJb8shSm/8c11f3ad631228807007580f45efde87/UST_Booster_Tutor_960x540.jpg"
+  },
+  {
+   "title": "MAGIC: THE GATHERING AND STAR WARS™ UNITE TWO LEGENDARY FANDOMS",
+   "url": "https://magic.wizards.com/en/news/announcements/magic-the-gathering-and-star-wars-unite-two-legendary-fandoms",
+   "section": "Announcements",
+   "date": "2026-12-08",
+   "summary": "First Tentpole Magic: The Gathering | Star Wars Set to Be Released in 2027 as Part of Multi-year Collaboration",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/7jeD5fsJmkVBxLZObMsKvo/2996a8a5bb00087d40e48fa35075ae9c/SWR-1208-1920x1080-ANN.webp"
   },
   {
    "title": "The State of Design 2026, Part 1",
@@ -51,12 +59,12 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/3ZKFVCed6Sa7m5z1QRyebE/9213e31e5020389cdfd47d2522a3a72d/MTGA_News_Icon.jpg"
   },
   {
-   "title": "MTG Arena Announcements – November 30, 2026",
-   "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-november-30-2026",
-   "section": "Mtg Arena",
+   "title": "Banned and Restricted Announcement – November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026",
+   "section": "Announcements",
    "date": "2026-11-30",
-   "summary": "Catch up with the latest info and events on MTG Arena.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg"
+   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
   },
   {
    "title": "Collecting Nauctis: The Sunken Realm | A First Look",
