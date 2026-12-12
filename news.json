@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-11T04:45Z",
+ "updated": "2026-12-12T04:30Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
+  {
+   "title": "Premier Play in 2027: Introducing Arena Pro Tour Qualifiers and More",
+   "url": "https://magic.wizards.com/en/news/mtg-arena/premier-play-2027",
+   "section": "Mtg Arena",
+   "date": "2026-12-11",
+   "summary": "Get the 2027 MTG Arena Premier Play plan: new Arena Pro Tour Qualifiers, six Arena Limited Championship Qualifiers, and three Arena Championships.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/3htz1QrP7Fq2LumcgRJXpy/1ae6fde326f97339ee724f4be94cada9/en_articles_archive_magic-digital_mtg-arena-announcements-march-31-2021-meta-image.jpeg"
+  },
   {
    "title": "Arena Powered Cube Draft, December 8–January 12",
    "url": "https://magic.wizards.com/en/news/mtg-arena/arena-powered-cube-draft",
@@ -49,14 +57,6 @@
    "date": "2026-12-03",
    "summary": "MagicCon is coming to Japan! See what's in store and join us May 14–16 at Makuhari Messe for the second MagicCon of the 2027 season and a full weekend dedicated to Magic: The Gathering.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/6qEuXosmoQVZaTpFuzYbcW/12b9b2e1b70d6e8d5b154b4e7909f82f/MC_Tokyo_1920x1080_EN.webp"
-  },
-  {
-   "title": "Introducing Social Updates and Discord Integration on MTG Arena",
-   "url": "https://magic.wizards.com/en/news/mtg-arena/social-updates-and-discord-integration",
-   "section": "Mtg Arena",
-   "date": "2026-12-03",
-   "summary": "A suite of new social enhancements are coming to MTG Arena via Discord.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/3ZKFVCed6Sa7m5z1QRyebE/9213e31e5020389cdfd47d2522a3a72d/MTGA_News_Icon.jpg"
   },
   {
    "title": "Banned and Restricted Announcement – November 30, 2026",
