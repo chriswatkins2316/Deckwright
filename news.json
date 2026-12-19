@@ -1,15 +1,7 @@
 {
- "updated": "2026-12-18T16:55Z",
+ "updated": "2026-12-19T16:02Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
-  {
-   "title": "The 2026 Magic: The Gathering Holiday Promo Card",
-   "url": "https://magic.wizards.com/en/news/announcements/the-2026-magic-the-gathering-holiday-promo-card",
-   "section": "Announcements",
-   "date": "2026-12-14",
-   "summary": "Thank you to the stores, employees, partners, and friends who make the gathering truly magical.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/uiI2fg1dpiXeuEG5nk8eM/b5d4a8f28b4ccce3fe661aa8a778b0e3/H26_Feldon-s_Candy_Cane_1920x1080.webp"
-  },
   {
    "title": "Secret Lair Announces: Doomsdrop",
    "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
@@ -17,14 +9,6 @@
    "date": "2026-12-14",
    "summary": "Doctor Victor von Doom, ruler of Latveria, sorcerer of great renown, and greatest opposition to the dastardly Reed Richards, headlines Doomsdrop, arriving December 16, 2026!",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/3OodFSEJvs7eburzMC7jNg/ea3517df95b0650dc74c2aa8d2a39c81/SLD_Doomsdrop_1920x1080.webp"
-  },
-  {
-   "title": "Commander Banned and Restricted Announcement – December 14, 2026",
-   "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
-   "section": "Announcements",
-   "date": "2026-12-14",
-   "summary": "Announcing changes to the Commander format effective December 14, 2026.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/dMnzRY7L4nWYKmfJ9h7fL/14737d03f05249b1d6035b355d34a7a3/new_default_wizards_icon_header.jpg"
   },
   {
    "title": "Commander Brackets Beta Update – December 14, 2026",
@@ -35,12 +19,12 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
   },
   {
-   "title": "The State of Design 2026, Part 2",
-   "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-2",
-   "section": "Making Magic",
+   "title": "Commander Banned and Restricted Announcement – December 14, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/commander-banned-and-restricted-december-14-2026",
+   "section": "Announcements",
    "date": "2026-12-14",
-   "summary": "Where has Magic gone this past year, how did fans react, and what does it mean for the future? Mark Rosewater concludes \"State of Design 2026\" in part two of his annual series.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/6IZ867FDcC6dMMRZFioCYN/2c640838f385ccc24f5de9c7e89e76a6/MSH_Kindred_Discovery_1920x1080.webp"
+   "summary": "Announcing changes to the Commander format effective December 14, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/dMnzRY7L4nWYKmfJ9h7fL/14737d03f05249b1d6035b355d34a7a3/new_default_wizards_icon_header.jpg"
   },
   {
    "title": "Arena Direct for Lorwyn Eclipsed, December 18–20",
@@ -51,12 +35,28 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/6sUYzUo0e5zcQ9vZlUexet/d31e9a4cd6e84e06ddf81fdaadaf004b/oselMuPThJ.webp"
   },
   {
+   "title": "The 2026 Magic: The Gathering Holiday Promo Card",
+   "url": "https://magic.wizards.com/en/news/announcements/the-2026-magic-the-gathering-holiday-promo-card",
+   "section": "Announcements",
+   "date": "2026-12-14",
+   "summary": "Thank you to the stores, employees, partners, and friends who make the gathering truly magical.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/uiI2fg1dpiXeuEG5nk8eM/b5d4a8f28b4ccce3fe661aa8a778b0e3/H26_Feldon-s_Candy_Cane_1920x1080.webp"
+  },
+  {
    "title": "MTG Arena Announcements – December 14, 2026",
    "url": "https://magic.wizards.com/en/news/mtg-arena/announcements-december-14-2026",
    "section": "Mtg Arena",
    "date": "2026-12-14",
    "summary": "Catch up with the latest info and events on MTG Arena.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg"
+  },
+  {
+   "title": "The State of Design 2026, Part 2",
+   "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-2",
+   "section": "Making Magic",
+   "date": "2026-12-14",
+   "summary": "Where has Magic gone this past year, how did fans react, and what does it mean for the future? Mark Rosewater concludes \"State of Design 2026\" in part two of his annual series.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6IZ867FDcC6dMMRZFioCYN/2c640838f385ccc24f5de9c7e89e76a6/MSH_Kindred_Discovery_1920x1080.webp"
   },
   {
    "title": "Love Your Local Game Store Returns with a New Sol Ring Promo",
