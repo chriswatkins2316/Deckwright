@@ -1,7 +1,15 @@
 {
- "updated": "2026-12-20T16:20Z",
+ "updated": "2026-12-21T20:26Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
+  {
+   "title": "Arena Direct: Powered Cube Draft, December 25–27",
+   "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
+   "section": "Mtg Arena",
+   "date": "2026-12-21",
+   "summary": "Play MTG Arena and win physical Magic: The Gathering cards in Arena Direct events!",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/1dXh4sGEqOPHMw4qLLyMR8/9bfbe58c139f223361c240c39a47253d/XrrE4KYZXx.webp"
+  },
   {
    "title": "Secret Lair Announces: Doomsdrop",
    "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
@@ -25,14 +33,6 @@
    "date": "2026-12-14",
    "summary": "Announcing changes to the Commander format effective December 14, 2026.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/dMnzRY7L4nWYKmfJ9h7fL/14737d03f05249b1d6035b355d34a7a3/new_default_wizards_icon_header.jpg"
-  },
-  {
-   "title": "Arena Direct for Lorwyn Eclipsed, December 18–20",
-   "url": "https://magic.wizards.com/en/news/mtg-arena/arena-direct",
-   "section": "Mtg Arena",
-   "date": "2026-12-14",
-   "summary": "Play MTG Arena and win physical Magic: The Gathering cards in Arena Direct events!",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/6sUYzUo0e5zcQ9vZlUexet/d31e9a4cd6e84e06ddf81fdaadaf004b/oselMuPThJ.webp"
   },
   {
    "title": "The 2026 Magic: The Gathering Holiday Promo Card",
