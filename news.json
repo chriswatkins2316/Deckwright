@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T18:16Z",
+ "updated": "2026-12-23T18:12Z",
  "source": "https://magic.wizards.com/en/news",
  "items": [
   {
@@ -9,14 +9,6 @@
    "date": "2026-12-21",
    "summary": "Play MTG Arena and win physical Magic: The Gathering cards in Arena Direct events!",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1dXh4sGEqOPHMw4qLLyMR8/9bfbe58c139f223361c240c39a47253d/XrrE4KYZXx.webp"
-  },
-  {
-   "title": "Secret Lair Announces: Doomsdrop",
-   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
-   "section": "Announcements",
-   "date": "2026-12-14",
-   "summary": "Doctor Victor von Doom, ruler of Latveria, sorcerer of great renown, and greatest opposition to the dastardly Reed Richards, headlines Doomsdrop, arriving December 16, 2026!",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/3OodFSEJvs7eburzMC7jNg/ea3517df95b0650dc74c2aa8d2a39c81/SLD_Doomsdrop_1920x1080.webp"
   },
   {
    "title": "Commander Brackets Beta Update – December 14, 2026",
@@ -51,6 +43,14 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/1qqHUJ9cKYenQosEqhXIPD/968f0dfadd6c9b3841beb7a93058e210/en_articles_archive_magic-digital_mtg-arena-announcements-september-14-2022-meta-image.jpeg"
   },
   {
+   "title": "Secret Lair Announces: Doomsdrop",
+   "url": "https://magic.wizards.com/en/news/announcements/secret-lair-announces-doomsdrop",
+   "section": "Announcements",
+   "date": "2026-12-14",
+   "summary": "Doctor Victor von Doom, ruler of Latveria, sorcerer of great renown, and greatest opposition to the dastardly Reed Richards, headlines Doomsdrop, arriving December 16, 2026!",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/3OodFSEJvs7eburzMC7jNg/ea3517df95b0650dc74c2aa8d2a39c81/SLD_Doomsdrop_1920x1080.webp"
+  },
+  {
    "title": "The State of Design 2026, Part 2",
    "url": "https://magic.wizards.com/en/news/making-magic/state-of-design-2026-part-2",
    "section": "Making Magic",
@@ -59,12 +59,12 @@
    "image": "https://images.ctfassets.net/s5n2t79q9icq/6IZ867FDcC6dMMRZFioCYN/2c640838f385ccc24f5de9c7e89e76a6/MSH_Kindred_Discovery_1920x1080.webp"
   },
   {
-   "title": "Love Your Local Game Store Returns with a New Sol Ring Promo",
-   "url": "https://magic.wizards.com/en/news/announcements/love-your-local-game-store-returns-with-a-new-sol-ring-promo",
+   "title": "Banned and Restricted Announcement – November 30, 2026",
+   "url": "https://magic.wizards.com/en/news/announcements/banned-and-restricted-november-30-2026",
    "section": "Announcements",
-   "date": "2026-12-04",
-   "summary": "Shop local and get a retro frame Sol Ring promo when you spend $50 USD on Magic: The Gathering sealed product at a participating WPN store.",
-   "image": "https://images.ctfassets.net/s5n2t79q9icq/3La539aZhw6K7vRPhHKrff/b08cdf97ba6d35fefc4cc33635528d2f/BLB_Sol_Ring_Volkan_Baga_1920x1080.webp"
+   "date": "2026-11-30",
+   "summary": "Read about all the latest format developments and changes arriving to Pioneer, Modern, Alchemy, Timeless, and Competitive Brawl. Changes are effective November 30, 2026.",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/6MMJhk12pGmZCRxDFiDTBk/655d7b5cbc97c9df65a5a0e37b331435/new_default_wizards_icon_header.jpg"
   },
   {
    "title": "Collecting Nauctis: The Sunken Realm | A First Look",
@@ -105,6 +105,14 @@
    "date": "2026-10-30",
    "summary": "The Release Notes include info about the release of a new set, as well as clarifications and rulings involving that set's cards.",
    "image": "https://images.ctfassets.net/s5n2t79q9icq/6JZIWQVKMPBg3iz0JZhSbn/1d33334574c0d1862f941a33fdc35a8c/TRK-8001_IJNBTYDE_1920x1080_14.webp"
+  },
+  {
+   "title": "Magic: The Gathering® | Star Trek™ Commander Decklists",
+   "url": "https://magic.wizards.com/en/news/announcements/star-trek-commander-decklists",
+   "section": "Announcements",
+   "date": "2026-10-29",
+   "summary": "Bring the voyages and stories of Star Trek to your Commander games with four ready-to-play decks featuring the Federation, Klingons, Borg, and more!",
+   "image": "https://images.ctfassets.net/s5n2t79q9icq/2dmvMR90kZ4WQ2dtHnt7XD/2b2c69701fc5b6302d85b5427a915114/TRK_Austere_Command_1920x1080.webp"
   },
   {
    "title": "Collecting Magic: The Gathering® | Star Trek™",
